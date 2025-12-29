@@ -8,16 +8,17 @@ public class Book {
         this.author = author;
         this.yearPublish = yearPublish;
     }
-    public String getName(){
+
+    public String getName() {
         return name;
     }
 
-    public Author getAuthor(){
-       return author;
+    public Author getAuthor() {
+        return author;
 
     }
 
-    public int getYearPublish(){
+    public int getYearPublish() {
         return yearPublish;
     }
 
