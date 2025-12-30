@@ -8,15 +8,15 @@ public class Author {
 
     }
 
-    public String getFirstName(){
+    public String getFirstName() {
         return firstName;
     }
 
-    public String getLastname(){
+    public String getLastname() {
         return lastName;
     }
 
-    public String getFullName(){
+    public String getFullName() {
         return firstName + " " + lastName;
     }
 
