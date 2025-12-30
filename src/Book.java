@@ -3,6 +3,7 @@ public class Book {
     private Author author;
     private int yearPublish;
 
+
     public Book(String name, Author author, int yearPublish) {
         this.name = name;
         this.author = author;
@@ -13,15 +14,15 @@ public class Book {
         return name;
     }
 
-    public Author getAuthor() {
-        return author;
+    public String getAuthor() {
+        return author.getFirstName() + " " + author.getLastname();
+
 
     }
 
     public int getYearPublish() {
         return yearPublish;
     }
-
 
     //Сеттер
 
